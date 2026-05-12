@@ -1,4 +1,4 @@
-#  
+#  dandy's world Script professional is the best dandy's world Script, featuring unlimited stamina and no clip. Safe and powerful for all your needs.
 
 
 
